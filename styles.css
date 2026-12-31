@@ -92,3 +92,31 @@ dialog{background:#071b11;color:#f8edc8;border-color:#d6aa32}dialog p{color:#e0d
 @media(max-width:420px){.topbar{grid-template-columns:104px minmax(0,1fr) 28px;gap:3px;padding:4px}.connection-label{font-size:7px}.quick-status{font-size:6.5px}.brand-logo{height:51px}.ad-slot{width:27px;height:21px}.footer-main{grid-template-columns:1fr 1.5fr 1fr}}
 
 .quote-select{width:100%;text-align:left;cursor:pointer;color:#f5efdc;font:inherit;align-items:flex-start;gap:3px}.quote-select:active{transform:scale(.99)}.quote-select:focus-visible{outline:2px solid #ffe28a;outline-offset:2px}.quote-select small{font-size:10px;color:#d5c99e}
+
+/* v1.8.6 centered brand and functional compact navigation */
+.topbar{grid-template-columns:112px minmax(0,1fr) 52px;min-height:104px;padding:7px 12px;gap:10px}
+.head-tools{display:flex;flex-direction:column;justify-content:center;gap:7px;min-width:0}
+.head-tools .outline-btn{flex:initial;width:100%;font-size:11px;padding:8px 5px}
+.brand{width:100%;justify-content:center}
+.brand-logo{width:min(100%,690px);height:88px;object-fit:contain}
+.brand:after{content:"";display:block;position:absolute}
+.topbar:after{content:"";position:absolute;left:calc(112px + 12px + 8%);right:calc(52px + 12px + 8%);bottom:5px;height:2px;background:linear-gradient(90deg,transparent,#9b741c,#ffe28a,#9b741c,transparent);box-shadow:0 0 7px #d6aa3277;pointer-events:none}
+.dashboard-quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.dashboard-quick button,.dashboard-quick .quick-static{display:flex;flex-direction:column;gap:4px;align-items:flex-start;text-align:left;padding:9px 11px;border:1px solid #a98229;border-radius:10px;background:linear-gradient(145deg,#092b1b,#03150d);color:#f6e8b8;min-width:0}
+.dashboard-quick span{font-size:10px;color:#d9c58b}.dashboard-quick b{font-size:11px;color:#6cf09a;overflow-wrap:anywhere}
+.app-menu{display:flex;gap:7px;flex-wrap:wrap;padding:10px 12px;background:#03180e;position:sticky;top:104px;z-index:28;box-shadow:0 4px 10px #0005}
+.app-menu button{background:linear-gradient(145deg,#30250b,#171305);color:#ffe28a;border:1px solid #a98229;padding:9px 12px;font-size:12px}
+.app-menu button:active{transform:translateY(1px)}
+.menu-view-title{color:#ffe28a;font:700 20px Georgia,serif;margin:8px 0 12px}
+.menu-back{margin:0 0 10px}
+.voice-settings-panel{margin-top:14px}
+@media(max-width:760px){.topbar{grid-template-columns:72px minmax(0,1fr) 34px;min-height:84px;padding:5px 6px;gap:5px}.head-tools .outline-btn{font-size:8px;padding:6px 2px}.brand-logo{height:68px;width:100%}.topbar:after{left:80px;right:42px;bottom:4px}.app-menu{top:84px;padding:7px;gap:5px}.app-menu button{font-size:10px;padding:7px 8px}.dashboard-quick{grid-template-columns:repeat(2,minmax(0,1fr))}.dashboard-quick button,.dashboard-quick .quick-static{padding:8px}.dashboard-quick b{font-size:10px}}
+@media(max-width:420px){.topbar{grid-template-columns:65px minmax(0,1fr) 29px;min-height:76px}.brand-logo{height:60px}.topbar:after{left:72px;right:36px}.app-menu{top:76px}}
+@media(min-width:761px){.topbar{min-height:138px}.brand-logo{height:120px}}
+/* v1.8.7 requested Option Chain placement, support footer and live-mode sound status */
+.option-chain-wrap{display:flex;flex-direction:column;gap:5px;justify-content:flex-end;min-width:0}.field-caption{font-size:12px;font-weight:700;color:#f4d77e}.option-chain-button{min-height:42px;font-weight:800;border:1px solid #e0bd58;background:linear-gradient(135deg,#352708,#171305);color:#ffe28a}.option-chain-wrap small{font-size:10px;line-height:1.3;color:#d8c88c;overflow-wrap:anywhere}.option-preview-warning{color:#ffd875!important}.powered-by{text-align:center;padding:8px 0 2px;color:#d8c88c;font-size:12px}.powered-by strong{color:#f4d77e;font:700 17px Georgia,serif}.footer-main{grid-template-columns:1fr 1fr}.footer-contact{display:flex;align-items:center;justify-content:center;gap:12px}.footer-contact a{display:grid;place-items:center;width:38px;height:38px;border:1px solid #d6aa32;border-radius:50%;background:#06170f;color:#ffe28a;text-decoration:none;font-size:19px;font-weight:800}.mode-panel{scroll-margin-top:110px}#optionChainDialog{max-height:88vh;overflow:auto}@media(max-width:760px){.option-chain-wrap{grid-column:span 2}.footer-main{grid-template-columns:1fr}.footer-contact{padding:5px}.option-chain-button{width:100%}}
+
+/* Live ambient sound control: visible, high-contrast action button */
+#liveSoundToggle{min-height:40px;font-weight:800;border:2px solid #d6aa32;padding:9px 14px}
+.voice-settings-panel .voice-controls{display:flex;align-items:center;gap:12px}
+@media(max-width:520px){.voice-settings-panel .voice-controls{align-items:stretch;flex-direction:column}.voice-settings-panel .voice-volume{justify-content:space-between}}
